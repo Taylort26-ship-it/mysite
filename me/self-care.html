@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Space | Self-Care</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f5ed;
+            color: #3d4938;
+        }
+
+        header {
+            background-color: #e9eddf;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            color: #40523a;
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #40523a;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .intro {
+            text-align: center;
+            background-color: #a9ba99;
+            padding: 45px 20px;
+        }
+
+        .intro h1 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            font-weight: normal;
+            margin: 0 0 12px;
+        }
+
+        .intro p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        .selfcare-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr 1fr;
+            gap: 25px;
+            padding: 45px 7%;
+            align-items: start;
+        }
+
+        .idea-box {
+            background-color: #e9eddf;
+            padding: 25px;
+            border-radius: 6px;
+        }
+
+        .idea-box h2 {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            font-weight: normal;
+            margin-top: 0;
+        }
+
+        .idea-box ul {
+            padding-left: 20px;
+        }
+
+        .idea-box li {
+            margin-bottom: 14px;
+            line-height: 1.6;
+        }
+
+        .image-area img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 12px;
+        }
+
+        .image-area img:last-child {
+            height: 160px;
+        }
+
+        .reminder {
+            background-color: #dce3d3;
+            text-align: center;
+            padding: 35px 20px;
+            margin: 0 7% 45px;
+            border-radius: 6px;
+        }
+
+        .reminder h2 {
+            font-family: Georgia, serif;
+            font-weight: normal;
+            font-size: 27px;
+        }
+
+        .reminder p {
+            line-height: 1.7;
+        }
+
+        footer {
+            background-color: #e9eddf;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 750px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .selfcare-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .image-area img {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">A Little Space</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="self-care.html">Self-Care</a>
+            <a href="stress.html">Stress & Everyday Life</a>
+            <a href="resources.html">Helpful Resources</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>A Little Time for You</h1>
+            <p>
+                Taking care of yourself does not have to mean making
+                big changes. Sometimes the smallest things can help
+                you feel more relaxed, refreshed, and balanced.
+            </p>
+        </section>
+
+        <section class="selfcare-layout">
+
+            <div class="idea-box">
+                <h2>Little Ways to Care for Yourself</h2>
+                <ul>
+                    <li>Take a short walk outside.</li>
+                    <li>Listen to music you enjoy.</li>
+                    <li>Take a break from your phone.</li>
+                    <li>Get enough rest and sleep.</li>
+                    <li>Spend time doing something you love.</li>
+                </ul>
+            </div>
+
+            <div class="image-area">
+                <img
+                    src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1000&q=80"
+                    alt="A peaceful meditation space"
+                >
+
+                <img
+                    src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=80"
+                    alt="Sunrise over a quiet landscape"
+                >
+            </div>
+
+            <div class="idea-box">
+                <h2>Need a Reset?</h2>
+                <ul>
+                    <li>Take a few slow, deep breaths.</li>
+                    <li>Stretch your body for a few minutes.</li>
+                    <li>Drink some water.</li>
+                    <li>Write down what's on your mind.</li>
+                    <li>Give yourself permission to slow down.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section class="reminder">
+            <h2>Remember to Make Time for Yourself</h2>
+            <p>
+                Self-care looks different for everyone. You do not
+                have to do everything at once. Start small and find
+                what makes you feel your best.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>A Little Space | A place to pause, recharge, and take care of yourself.</p>
+    </footer>
+
+</body>
+</html>
