@@ -153,6 +153,132 @@
             line-height: 1.8;
         }
 
+        /* Community section */
+
+        .community {
+            background-color: #e9eddf;
+            padding: 55px 8%;
+        }
+
+        .community-heading {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 35px;
+        }
+
+        .community-heading h2 {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            font-weight: normal;
+            margin-bottom: 12px;
+        }
+
+        .community-heading p {
+            line-height: 1.8;
+        }
+
+        .community-container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .community-box {
+            background-color: #f7f5ed;
+            padding: 25px;
+            border-radius: 7px;
+            margin-bottom: 25px;
+        }
+
+        .community-box h3 {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            font-weight: normal;
+            margin-top: 0;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .category {
+            background-color: #dce3d3;
+            padding: 15px 10px;
+            text-align: center;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .share-box textarea {
+            width: 100%;
+            min-height: 120px;
+            padding: 15px;
+            border: 1px solid #cbd5c0;
+            border-radius: 6px;
+            background-color: #fff;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            resize: vertical;
+        }
+
+        .share-box select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #cbd5c0;
+            border-radius: 6px;
+            background-color: #fff;
+            color: #3d4938;
+        }
+
+        .share-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 24px;
+            background-color: #a9ba99;
+            color: #35432f;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .sample-post {
+            border-bottom: 1px solid #dce3d3;
+            padding: 15px 0;
+        }
+
+        .sample-post:last-child {
+            border-bottom: none;
+        }
+
+        .post-category {
+            color: #718064;
+            font-size: 12px;
+        }
+
+        .sample-post p {
+            line-height: 1.7;
+        }
+
+        .comment {
+            background-color: #e9eddf;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 12px;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .community-note {
+            text-align: center;
+            font-size: 13px;
+            line-height: 1.7;
+            color: #66735e;
+            max-width: 700px;
+            margin: 25px auto 0;
+        }
+
         footer {
             background-color: #e9eddf;
             text-align: center;
@@ -179,6 +305,10 @@
 
             .daily-life img {
                 width: 100%;
+            }
+
+            .category-grid {
+                grid-template-columns: repeat(2, 1fr);
             }
         }
     </style>
@@ -288,6 +418,116 @@
                 You deserve time to rest, recharge, and take care
                 of yourself.
             </p>
+        </section>
+
+        <!-- You're Not Alone community section -->
+
+        <section class="community">
+
+            <div class="community-heading">
+                <h2>You're Not Alone</h2>
+                <p>
+                    Sometimes it helps to talk to people who understand.
+                    Share what's on your mind, read other people's
+                    experiences, and remember that you are not alone
+                    in what you're going through.
+                </p>
+            </div>
+
+            <div class="community-container">
+
+                <div class="community-box">
+                    <h3>What would you like to talk about?</h3>
+                    <p>Choose a topic that feels closest to what you're experiencing.</p>
+
+                    <div class="category-grid">
+                        <div class="category">Stress & Anxiety</div>
+                        <div class="category">School & Work</div>
+                        <div class="category">Relationships</div>
+                        <div class="category">Family</div>
+                        <div class="category">Self-Confidence</div>
+                        <div class="category">Everyday Life</div>
+                    </div>
+                </div>
+
+                <div class="community-box share-box">
+                    <h3>Share Your Experience</h3>
+                    <p>
+                        Everyone has a different story. If you feel
+                        comfortable, this is a space to share yours.
+                    </p>
+
+                    <select aria-label="Choose a discussion topic" disabled>
+                        <option>Choose a topic</option>
+                        <option>Stress & Anxiety</option>
+                        <option>School & Work</option>
+                        <option>Relationships</option>
+                        <option>Family</option>
+                        <option>Self-Confidence</option>
+                        <option>Everyday Life</option>
+                    </select>
+
+                    <textarea
+                        placeholder="What's been on your mind lately?"
+                        aria-label="Write your experience"
+                        disabled
+                    ></textarea>
+
+                    <button class="share-button" type="button" disabled>
+                        Posting Feature Coming Soon
+                    </button>
+                </div>
+
+                <div class="community-box">
+                    <h3>Community Conversations</h3>
+
+                    <div class="sample-post">
+                        <h4>Feeling overwhelmed with school lately</h4>
+                        <span class="post-category">School & Work · Example post</span>
+
+                        <p>
+                            I've been trying to balance school, work,
+                            and everything else. Some days it feels
+                            like there's just not enough time.
+                        </p>
+
+                        <div class="comment">
+                            <strong>Example comment:</strong>
+                            I completely understand. Taking things
+                            one day at a time has helped me.
+                        </div>
+                    </div>
+
+                    <div class="sample-post">
+                        <h4>Learning to make time for myself</h4>
+                        <span class="post-category">Everyday Life · Example post</span>
+
+                        <p>
+                            I spend so much time worrying about
+                            everything I need to do that I sometimes
+                            forget to take a break.
+                        </p>
+
+                        <div class="comment">
+                            <strong>Example comment:</strong>
+                            It's okay to slow down. You deserve
+                            time for yourself, too.
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="community-note">
+                    This is intended to be a supportive space.
+                    Please respect other people's experiences and
+                    avoid sharing private information. Community
+                    posting and comments are not active yet.
+                    If you are in immediate danger or need urgent
+                    support, please contact emergency services.
+                </p>
+
+            </div>
+
         </section>
 
     </main>
