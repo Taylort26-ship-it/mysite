@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little Space | Helpful Resources</title>
+    <title>A Little Space | My Photos</title>
 
     <style>
         * {
@@ -70,13 +70,13 @@
             line-height: 1.8;
         }
 
-        .resources {
-            max-width: 1050px;
+        .photos {
+            max-width: 1100px;
             margin: auto;
             padding: 45px 25px;
         }
 
-        .resources h2 {
+        .photos h2 {
             font-family: Georgia, serif;
             font-size: 29px;
             font-weight: normal;
@@ -84,48 +84,46 @@
             margin-bottom: 30px;
         }
 
-        .resource-grid {
+        .photo-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 22px;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
         }
 
-        .resource-card {
+        .photo-card {
             background-color: #e9eddf;
-            padding: 25px;
+            padding: 12px;
             border-radius: 6px;
         }
 
-        .resource-card h3 {
+        .photo-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            border-radius: 4px;
+        }
+
+        .photo-card p {
+            text-align: center;
             font-family: Georgia, serif;
-            font-size: 22px;
-            font-weight: normal;
-            margin-top: 0;
+            font-size: 17px;
+            margin: 15px 5px 8px;
         }
 
-        .resource-card p {
-            line-height: 1.7;
-            font-size: 15px;
-        }
-
-        .resource-card a {
-            color: #40523a;
-            font-weight: bold;
-        }
-
-        .support {
+        .closing {
             background-color: #dce3d3;
             text-align: center;
             padding: 40px 20px;
         }
 
-        .support h2 {
+        .closing h2 {
             font-family: Georgia, serif;
             font-size: 28px;
             font-weight: normal;
         }
 
-        .support p {
+        .closing p {
             max-width: 700px;
             margin: auto;
             line-height: 1.8;
@@ -147,7 +145,13 @@
                 justify-content: center;
             }
 
-            .resource-grid {
+            .photo-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 450px) {
+            .photo-grid {
                 grid-template-columns: 1fr;
             }
         }
@@ -161,90 +165,76 @@
 
         <nav>
             <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="self-care.html">Self-Care</a>
-            <a href="stress.html">Stress & Everyday Life</a>
-            <a href="resources.html">Helpful Resources</a>
+            <a href="about.html">About Me</a>
+            <a href="self-care.html">My Interests</a>
+            <a href="stress.html">My Resume</a>
+            <a href="resources.html">My Photos</a>
         </nav>
     </header>
 
     <main>
 
         <section class="intro">
-            <h1>Helpful Resources</h1>
+            <h1>My Photos</h1>
             <p>
-                Sometimes finding the right information or support
-                can make a difference. Here are a few resources
-                that can help you learn more about well-being,
-                mental health, and taking care of yourself.
+                A few pictures that represent things I enjoy,
+                places I like, and little moments that make life
+                special. This page is a collection of memories
+                and things that inspire me.
             </p>
         </section>
 
-        <section class="resources">
-            <h2>Places to Find Support</h2>
+        <section class="photos">
+            <h2>A Collection of Moments</h2>
 
-            <div class="resource-grid">
+            <div class="photo-grid">
 
-                <div class="resource-card">
-                    <h3>Mental Health Information</h3>
-                    <p>
-                        Learn more about mental health, emotional
-                        well-being, and ways to take care of yourself.
-                    </p>
-                    <a href="https://www.nimh.nih.gov/health" target="_blank" rel="noopener noreferrer">
-                        Visit the National Institute of Mental Health
-                    </a>
+                <div class="photo-card">
+                    <img src="taylor-homepage.png" alt="A picture of Taylor">
+                    <p>A Little About Me</p>
                 </div>
 
-                <div class="resource-card">
-                    <h3>Stress Management</h3>
-                    <p>
-                        Explore information about stress, healthy
-                        coping skills, and managing everyday challenges.
-                    </p>
-                    <a href="https://www.cdc.gov/mental-health/" target="_blank" rel="noopener noreferrer">
-                        Visit the CDC Mental Health Resources
-                    </a>
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80" alt="Sunlight over a peaceful landscape">
+                    <p>Enjoying the Outdoors</p>
                 </div>
 
-                <div class="resource-card">
-                    <h3>Emotional Support</h3>
-                    <p>
-                        Find information and support when you are
-                        having a difficult time or need someone to talk to.
-                    </p>
-                    <a href="https://www.samhsa.gov/" target="_blank" rel="noopener noreferrer">
-                        Visit SAMHSA
-                    </a>
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="A quiet forest surrounded by trees">
+                    <p>Peaceful Places</p>
                 </div>
 
-                <div class="resource-card">
-                    <h3>Help Is Available</h3>
-                    <p>
-                        If you or someone you know is experiencing
-                        a mental health crisis, support is available.
-                    </p>
-                    <a href="https://988lifeline.org/" target="_blank" rel="noopener noreferrer">
-                        Visit the 988 Suicide & Crisis Lifeline
-                    </a>
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="A colorful concert with lights">
+                    <p>Music and Memories</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="A beautiful outdoor view">
+                    <p>Beautiful Views</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="A peaceful lake and mountain landscape">
+                    <p>Little Things Worth Remembering</p>
                 </div>
 
             </div>
         </section>
 
-        <section class="support">
-            <h2>You Don't Have to Figure Everything Out Alone</h2>
+        <section class="closing">
+            <h2>Making Memories Along the Way</h2>
             <p>
-                Reaching out for help is okay. Whether you need
-                information, encouragement, or someone to listen,
-                there are people and resources available to support you.
+                I enjoy having pictures to look back on because
+                they capture moments that might otherwise be forgotten.
+                Sometimes the simplest moments become the best memories.
             </p>
         </section>
 
     </main>
 
     <footer>
-        <p>A Little Space | A place to pause, recharge, and take care of yourself.</p>
+        <p>© 2026 A Little Space | Taylor</p>
     </footer>
 
 </body>
