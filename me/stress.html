@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Space | Stress & Everyday Life</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f5ed;
+            color: #3d4938;
+        }
+
+        header {
+            background-color: #e9eddf;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            color: #40523a;
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #40523a;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .intro {
+            background-color: #a9ba99;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .intro h1 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            font-weight: normal;
+            margin: 0 0 15px;
+        }
+
+        .intro p {
+            max-width: 680px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .content {
+            padding: 45px 8%;
+        }
+
+        .content h2 {
+            font-family: Georgia, serif;
+            font-weight: normal;
+            font-size: 29px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .stress-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .stress-card {
+            background-color: #e9eddf;
+            padding: 25px;
+            border-radius: 6px;
+        }
+
+        .stress-card h3 {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            font-weight: normal;
+            margin-top: 0;
+        }
+
+        .stress-card p {
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .daily-life {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            background-color: #dce3d3;
+            padding: 40px 8%;
+            margin-bottom: 45px;
+        }
+
+        .daily-life img {
+            width: 45%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .daily-life-text {
+            flex: 1;
+        }
+
+        .daily-life h2 {
+            font-family: Georgia, serif;
+            font-size: 29px;
+            font-weight: normal;
+        }
+
+        .daily-life p {
+            line-height: 1.8;
+        }
+
+        .reminder {
+            text-align: center;
+            padding: 35px 20px;
+            max-width: 750px;
+            margin: auto auto 45px;
+        }
+
+        .reminder h2 {
+            font-family: Georgia, serif;
+            font-size: 28px;
+            font-weight: normal;
+        }
+
+        .reminder p {
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #e9eddf;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .stress-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .daily-life {
+                flex-direction: column;
+            }
+
+            .daily-life img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">A Little Space</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="self-care.html">Self-Care</a>
+            <a href="stress.html">Stress & Everyday Life</a>
+            <a href="resources.html">Helpful Resources</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h1>Stress & Everyday Life</h1>
+            <p>
+                Life can get busy, and sometimes it feels like there
+                is never enough time to slow down. Finding small ways
+                to manage stress can make everyday life feel a little
+                more balanced.
+            </p>
+        </section>
+
+        <section class="content">
+            <h2>Finding Ways to Manage Stress</h2>
+
+            <div class="stress-grid">
+
+                <div class="stress-card">
+                    <h3>Take a Moment to Breathe</h3>
+                    <p>
+                        When things feel overwhelming, step away for
+                        a moment. Take a few slow breaths and give
+                        yourself time to reset before moving on.
+                    </p>
+                </div>
+
+                <div class="stress-card">
+                    <h3>Make Time to Relax</h3>
+                    <p>
+                        Listen to music, read a book, go for a walk,
+                        or do something you enjoy. Even a short break
+                        can help you feel refreshed.
+                    </p>
+                </div>
+
+                <div class="stress-card">
+                    <h3>Stay Organized</h3>
+                    <p>
+                        Writing down tasks and making a simple daily
+                        plan can help you keep track of responsibilities
+                        without feeling as overwhelmed.
+                    </p>
+                </div>
+
+                <div class="stress-card">
+                    <h3>Get Enough Rest</h3>
+                    <p>
+                        Give yourself time to recharge. Getting rest
+                        and making time for sleep can help you feel
+                        more prepared for the day ahead.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="daily-life">
+
+            <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=80"
+                alt="A peaceful and organized workspace"
+            >
+
+            <div class="daily-life-text">
+                <h2>Making Everyday Life Easier</h2>
+
+                <p>
+                    You do not have to have everything figured out.
+                    Start with small steps that make your day feel
+                    more manageable.
+                </p>
+
+                <p>
+                    Try setting aside time for yourself, keeping a
+                    simple routine, and remembering that it is okay
+                    to take things one day at a time.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="reminder">
+            <h2>Give Yourself Some Grace</h2>
+
+            <p>
+                Not every day will go as planned, and that is okay.
+                Remember that taking a break is not falling behind.
+                You deserve time to rest, recharge, and take care
+                of yourself.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>A Little Space | A place to pause, recharge, and take care of yourself.</p>
+    </footer>
+
+</body>
+</html>
