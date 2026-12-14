@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Space | Home</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f5ed;
+            color: #3d4938;
+        }
+
+        header {
+            background-color: #e9eddf;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            color: #40523a;
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #40523a;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            padding: 65px 10%;
+            background-color: #a9ba99;
+            min-height: 480px;
+        }
+
+        .hero img {
+            width: 48%;
+            max-width: 500px;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .hero-text {
+            max-width: 450px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            font-weight: normal;
+            line-height: 1.2;
+            margin-top: 0;
+        }
+
+        .hero p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #e9eddf;
+            color: #40523a;
+            padding: 12px 22px;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 12px;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 55px 20px;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .welcome h2 {
+            font-family: Georgia, serif;
+            font-size: 30px;
+            font-weight: normal;
+        }
+
+        .welcome p {
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #e9eddf;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .hero {
+                flex-direction: column;
+                padding: 40px 7%;
+            }
+
+            .hero img {
+                width: 100%;
+                height: 250px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">A Little Space</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="self-care.html">Self-Care</a>
+            <a href="stress.html">Stress & Everyday Life</a>
+            <a href="resources.html">Helpful Resources</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80"
+                alt="A peaceful and comfortable living room"
+            >
+
+            <div class="hero-text">
+                <h1>A little space to slow down and look after yourself.</h1>
+
+                <p>
+                    Life can get busy, and sometimes we all need a moment
+                    to pause. A Little Space is here to share simple ideas,
+                    encouragement, and helpful resources for everyday
+                    well-being.
+                </p>
+
+                <a class="button" href="self-care.html">Take a Little Break</a>
+            </div>
+        </section>
+
+        <section class="welcome">
+            <h2>Welcome to A Little Space</h2>
+
+            <p>
+                This is a place to focus on yourself, find ways to manage
+                everyday stress, and discover small things that can make
+                a difference in your day. You do not have to have
+                everything figured out. Start with one small step.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>A Little Space | A place to pause, recharge, and take care of yourself.</p>
+    </footer>
+
+</body>
+</html>
