@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Space | Helpful Resources</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f5ed;
+            color: #3d4938;
+        }
+
+        header {
+            background-color: #e9eddf;
+            padding: 22px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            color: #40523a;
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #40523a;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .intro {
+            background-color: #a9ba99;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .intro h1 {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            font-weight: normal;
+            margin: 0 0 15px;
+        }
+
+        .intro p {
+            max-width: 680px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .resources {
+            max-width: 1050px;
+            margin: auto;
+            padding: 45px 25px;
+        }
+
+        .resources h2 {
+            font-family: Georgia, serif;
+            font-size: 29px;
+            font-weight: normal;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .resource-card {
+            background-color: #e9eddf;
+            padding: 25px;
+            border-radius: 6px;
+        }
+
+        .resource-card h3 {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            font-weight: normal;
+            margin-top: 0;
+        }
+
+        .resource-card p {
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .resource-card a {
+            color: #40523a;
+            font-weight: bold;
+        }
+
+        .support {
+            background-color: #dce3d3;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .support h2 {
+            font-family: Georgia, serif;
+            font-size: 28px;
+            font-weight: normal;
+        }
+
+        .support p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #e9eddf;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .resource-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">A Little Space</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="self-care.html">Self-Care</a>
+            <a href="stress.html">Stress & Everyday Life</a>
+            <a href="resources.html">Helpful Resources</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h1>Helpful Resources</h1>
+            <p>
+                Sometimes finding the right information or support
+                can make a difference. Here are a few resources
+                that can help you learn more about well-being,
+                mental health, and taking care of yourself.
+            </p>
+        </section>
+
+        <section class="resources">
+            <h2>Places to Find Support</h2>
+
+            <div class="resource-grid">
+
+                <div class="resource-card">
+                    <h3>Mental Health Information</h3>
+                    <p>
+                        Learn more about mental health, emotional
+                        well-being, and ways to take care of yourself.
+                    </p>
+                    <a href="https://www.nimh.nih.gov/health" target="_blank" rel="noopener noreferrer">
+                        Visit the National Institute of Mental Health
+                    </a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Stress Management</h3>
+                    <p>
+                        Explore information about stress, healthy
+                        coping skills, and managing everyday challenges.
+                    </p>
+                    <a href="https://www.cdc.gov/mental-health/" target="_blank" rel="noopener noreferrer">
+                        Visit the CDC Mental Health Resources
+                    </a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Emotional Support</h3>
+                    <p>
+                        Find information and support when you are
+                        having a difficult time or need someone to talk to.
+                    </p>
+                    <a href="https://www.samhsa.gov/" target="_blank" rel="noopener noreferrer">
+                        Visit SAMHSA
+                    </a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Help Is Available</h3>
+                    <p>
+                        If you or someone you know is experiencing
+                        a mental health crisis, support is available.
+                    </p>
+                    <a href="https://988lifeline.org/" target="_blank" rel="noopener noreferrer">
+                        Visit the 988 Suicide & Crisis Lifeline
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="support">
+            <h2>You Don't Have to Figure Everything Out Alone</h2>
+            <p>
+                Reaching out for help is okay. Whether you need
+                information, encouragement, or someone to listen,
+                there are people and resources available to support you.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>A Little Space | A place to pause, recharge, and take care of yourself.</p>
+    </footer>
+
+</body>
+</html>
