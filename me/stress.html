@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little Space | Stress & Everyday Life</title>
+    <title>A Little Space | My Resume</title>
 
     <style>
         * {
@@ -54,7 +54,7 @@
         .intro {
             background-color: #a9ba99;
             text-align: center;
-            padding: 55px 20px;
+            padding: 50px 20px;
         }
 
         .intro h1 {
@@ -65,218 +65,85 @@
         }
 
         .intro p {
-            max-width: 680px;
+            max-width: 750px;
             margin: auto;
             line-height: 1.8;
         }
 
-        .content {
-            padding: 45px 8%;
-        }
-
-        .content h2 {
-            font-family: Georgia, serif;
-            font-weight: normal;
-            font-size: 29px;
-            text-align: center;
-            margin-bottom: 30px;
-        }
-
-        .stress-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 22px;
-        }
-
-        .stress-card {
-            background-color: #e9eddf;
-            padding: 25px;
-            border-radius: 6px;
-        }
-
-        .stress-card h3 {
-            font-family: Georgia, serif;
-            font-size: 22px;
-            font-weight: normal;
-            margin-top: 0;
-        }
-
-        .stress-card p {
-            line-height: 1.7;
-            font-size: 15px;
-        }
-
-        .daily-life {
-            display: flex;
-            align-items: center;
-            gap: 35px;
-            background-color: #dce3d3;
-            padding: 40px 8%;
-            margin-bottom: 45px;
-        }
-
-        .daily-life img {
-            width: 45%;
-            height: 280px;
-            object-fit: cover;
-            border-radius: 6px;
-        }
-
-        .daily-life-text {
-            flex: 1;
-        }
-
-        .daily-life h2 {
-            font-family: Georgia, serif;
-            font-size: 29px;
-            font-weight: normal;
-        }
-
-        .daily-life p {
-            line-height: 1.8;
-        }
-
-        .reminder {
-            text-align: center;
-            padding: 35px 20px;
-            max-width: 750px;
-            margin: auto auto 45px;
-        }
-
-        .reminder h2 {
-            font-family: Georgia, serif;
-            font-size: 28px;
-            font-weight: normal;
-        }
-
-        .reminder p {
-            line-height: 1.8;
-        }
-
-        /* You're Not Alone community section */
-
-        .community {
-            background-color: #e9eddf;
-            padding: 55px 8%;
-        }
-
-        .community-heading {
-            text-align: center;
-            max-width: 750px;
-            margin: 0 auto 35px;
-        }
-
-        .community-heading h2 {
-            font-family: Georgia, serif;
-            font-size: 32px;
-            font-weight: normal;
-            margin-bottom: 12px;
-        }
-
-        .community-heading p {
-            line-height: 1.8;
-        }
-
-        .community-container {
-            max-width: 900px;
+        .resume {
+            max-width: 1000px;
             margin: auto;
+            padding: 45px 7%;
         }
 
-        .community-box {
-            background-color: #f7f5ed;
-            padding: 25px;
-            border-radius: 7px;
+        .resume h2 {
+            font-family: Georgia, serif;
+            font-size: 29px;
+            font-weight: normal;
             margin-bottom: 25px;
         }
 
-        .community-box h3 {
+        .resume-row {
+            display: grid;
+            grid-template-columns: 190px 1fr;
+            gap: 25px;
+            padding: 25px 0;
+            border-bottom: 1px solid #d3dacb;
+        }
+
+        .date {
+            font-weight: bold;
+            color: #66775b;
+            line-height: 1.7;
+        }
+
+        .details h3 {
             font-family: Georgia, serif;
-            font-size: 22px;
+            font-size: 21px;
             font-weight: normal;
+            margin: 0 0 10px;
+        }
+
+        .details p {
+            line-height: 1.7;
+            margin: 8px 0;
+        }
+
+        .details ul {
+            padding-left: 20px;
+        }
+
+        .details li {
+            line-height: 1.7;
+            margin-bottom: 8px;
+        }
+
+        .skills {
+            background-color: #e9eddf;
+            padding: 40px 8%;
+        }
+
+        .skills h2 {
+            font-family: Georgia, serif;
+            font-size: 29px;
+            font-weight: normal;
+            text-align: center;
             margin-top: 0;
         }
 
-        .category-grid {
+        .skills-grid {
+            max-width: 900px;
+            margin: 25px auto 0;
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 12px;
+            gap: 15px;
         }
 
-        .category {
-            background-color: #dce3d3;
-            padding: 15px 10px;
+        .skill {
+            background-color: #f7f5ed;
+            padding: 18px;
             text-align: center;
-            border-radius: 6px;
-            font-size: 14px;
-        }
-
-        .share-box textarea {
-            width: 100%;
-            min-height: 120px;
-            padding: 15px;
-            border: 1px solid #cbd5c0;
-            border-radius: 6px;
-            background-color: #fff;
-            font-family: Arial, sans-serif;
-            font-size: 14px;
-            resize: vertical;
-        }
-
-        .share-box select {
-            width: 100%;
-            padding: 12px;
-            margin-bottom: 15px;
-            border: 1px solid #cbd5c0;
-            border-radius: 6px;
-            background-color: #fff;
-            color: #3d4938;
-        }
-
-        .share-button {
-            display: inline-block;
-            margin-top: 15px;
-            padding: 12px 24px;
-            background-color: #a9ba99;
-            color: #35432f;
-            border: none;
             border-radius: 5px;
-            font-size: 14px;
-        }
-
-        .sample-post {
-            border-bottom: 1px solid #dce3d3;
-            padding: 15px 0;
-        }
-
-        .sample-post:last-child {
-            border-bottom: none;
-        }
-
-        .post-category {
-            color: #718064;
-            font-size: 12px;
-        }
-
-        .sample-post p {
-            line-height: 1.7;
-        }
-
-        .comment {
-            background-color: #e9eddf;
-            padding: 15px;
-            border-radius: 6px;
-            margin-top: 12px;
-            font-size: 14px;
-            line-height: 1.7;
-        }
-
-        .community-note {
-            text-align: center;
-            font-size: 13px;
-            line-height: 1.7;
-            color: #66735e;
-            max-width: 700px;
-            margin: 25px auto 0;
         }
 
         footer {
@@ -295,20 +162,13 @@
                 justify-content: center;
             }
 
-            .stress-grid {
+            .resume-row {
                 grid-template-columns: 1fr;
+                gap: 8px;
             }
 
-            .daily-life {
-                flex-direction: column;
-            }
-
-            .daily-life img {
-                width: 100%;
-            }
-
-            .category-grid {
-                grid-template-columns: repeat(2, 1fr);
+            .skills-grid {
+                grid-template-columns: 1fr 1fr;
             }
         }
     </style>
@@ -321,219 +181,132 @@
 
         <nav>
             <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="self-care.html">Self-Care</a>
-            <a href="stress.html">Stress & Everyday Life</a>
-            <a href="resources.html">Helpful Resources</a>
+            <a href="about.html">About Me</a>
+            <a href="self-care.html">My Interests</a>
+            <a href="stress.html">My Resume</a>
+            <a href="resources.html">My Photos</a>
         </nav>
     </header>
 
     <main>
 
         <section class="intro">
-            <h1>Stress & Everyday Life</h1>
+            <h1>My Resume</h1>
             <p>
-                Life can get busy, and sometimes it feels like there
-                is never enough time to slow down. Finding small ways
-                to manage stress can make everyday life feel a little
-                more balanced.
+                I am a dependable and hardworking college student
+                looking for opportunities to grow and gain new
+                experience. I am interested in positions where I
+                can use my organization, attention to detail,
+                teamwork, and ability to learn quickly.
             </p>
         </section>
 
-        <section class="content">
-            <h2>Finding Ways to Manage Stress</h2>
+        <section class="resume">
 
-            <div class="stress-grid">
+            <h2>Work Experience</h2>
 
-                <div class="stress-card">
-                    <h3>Take a Moment to Breathe</h3>
-                    <p>
-                        When things feel overwhelming, step away for
-                        a moment. Take a few slow breaths and give
-                        yourself time to reset before moving on.
-                    </p>
+            <div class="resume-row">
+                <div class="date">
+                    November 2024 – 2026
                 </div>
 
-                <div class="stress-card">
-                    <h3>Make Time to Relax</h3>
-                    <p>
-                        Listen to music, read a book, go for a walk,
-                        or do something you enjoy. Even a short break
-                        can help you feel refreshed.
-                    </p>
-                </div>
+                <div class="details">
+                    <h3>Mogan's Oyster House</h3>
+                    <p><strong>Positions:</strong> Assistant Manager, Server, Expo, and Hostess</p>
 
-                <div class="stress-card">
-                    <h3>Stay Organized</h3>
-                    <p>
-                        Writing down tasks and making a simple daily
-                        plan can help you keep track of responsibilities
-                        without feeling as overwhelmed.
-                    </p>
+                    <ul>
+                        <li>Provided customer service and helped resolve guest concerns.</li>
+                        <li>Handled reservations, orders, payments, and the Toast POS system.</li>
+                        <li>Assisted with cash drawers, deposits, and staff earnings.</li>
+                        <li>Helped supervise employees and keep daily operations organized.</li>
+                        <li>Worked in a fast-paced environment while managing multiple responsibilities.</li>
+                    </ul>
                 </div>
-
-                <div class="stress-card">
-                    <h3>Get Enough Rest</h3>
-                    <p>
-                        Give yourself time to recharge. Getting rest
-                        and making time for sleep can help you feel
-                        more prepared for the day ahead.
-                    </p>
-                </div>
-
             </div>
+
+            <div class="resume-row">
+                <div class="date">
+                    Summers 2023 – 2025
+                </div>
+
+                <div class="details">
+                    <h3>Private Childcare</h3>
+                    <p><strong>Position:</strong> Nanny / Childcare Provider</p>
+
+                    <ul>
+                        <li>Provided childcare for families in the local area.</li>
+                        <li>Helped with daily routines and kept children safe and supervised.</li>
+                        <li>Assisted with light cleaning and keeping household spaces organized.</li>
+                        <li>Communicated with parents about schedules and daily activities.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="resume-row">
+                <div class="date">
+                    2023 – Present
+                </div>
+
+                <div class="details">
+                    <h3>Private Pet Care</h3>
+                    <p><strong>Position:</strong> Pet Sitter / Dog Walker</p>
+
+                    <ul>
+                        <li>Provided pet sitting and dog walking for multiple families.</li>
+                        <li>Helped with feeding, walking, and everyday pet care routines.</li>
+                        <li>Followed owner instructions and made sure pets were cared for responsibly.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2>Education</h2>
+
+            <div class="resume-row">
+                <div class="date">
+                    Expected May 2027
+                </div>
+
+                <div class="details">
+                    <h3>Wor-Wic Community College</h3>
+                    <p>A.A. General Studies – Transfer</p>
+                    <p>Currently completing coursework and preparing to transfer to continue my education.</p>
+                </div>
+            </div>
+
+            <div class="resume-row">
+                <div class="date">
+                    2025
+                </div>
+
+                <div class="details">
+                    <h3>Stepping Stones Learning Academy</h3>
+                    <p>High School Diploma</p>
+                    <p>Graduated early after completing high school requirements.</p>
+                </div>
+            </div>
+
         </section>
 
-        <section class="daily-life">
+        <section class="skills">
+            <h2>My Skills</h2>
 
-            <img
-                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=80"
-                alt="A peaceful and organized workspace"
-            >
-
-            <div class="daily-life-text">
-                <h2>Making Everyday Life Easier</h2>
-
-                <p>
-                    You do not have to have everything figured out.
-                    Start with small steps that make your day feel
-                    more manageable.
-                </p>
-
-                <p>
-                    Try setting aside time for yourself, keeping a
-                    simple routine, and remembering that it is okay
-                    to take things one day at a time.
-                </p>
+            <div class="skills-grid">
+                <div class="skill">Communication</div>
+                <div class="skill">Organization</div>
+                <div class="skill">Time Management</div>
+                <div class="skill">Teamwork</div>
+                <div class="skill">Problem Solving</div>
+                <div class="skill">Customer Service</div>
+                <div class="skill">Attention to Detail</div>
+                <div class="skill">Multitasking</div>
+                <div class="skill">Dependability</div>
             </div>
-
-        </section>
-
-        <section class="reminder">
-            <h2>Give Yourself Some Grace</h2>
-
-            <p>
-                Not every day will go as planned, and that is okay.
-                Remember that taking a break is not falling behind.
-                You deserve time to rest, recharge, and take care
-                of yourself.
-            </p>
-        </section>
-
-        <!-- You're Not Alone community section -->
-
-        <section class="community">
-
-            <div class="community-heading">
-                <h2>You're Not Alone</h2>
-                <p>
-                    Sometimes it helps to talk to people who understand.
-                    Share what's on your mind, read other people's
-                    experiences, and remember that you are not alone
-                    in what you're going through.
-                </p>
-            </div>
-
-            <div class="community-container">
-
-                <div class="community-box">
-                    <h3>What would you like to talk about?</h3>
-                    <p>Choose a topic that feels closest to what you're experiencing.</p>
-
-                    <div class="category-grid">
-                        <div class="category">Stress & Anxiety</div>
-                        <div class="category">School & Work</div>
-                        <div class="category">Relationships</div>
-                        <div class="category">Family</div>
-                        <div class="category">Self-Confidence</div>
-                        <div class="category">Everyday Life</div>
-                    </div>
-                </div>
-
-                <div class="community-box share-box">
-                    <h3>Share Your Experience</h3>
-                    <p>
-                        Everyone has a different story. If you feel
-                        comfortable, this is a space to share yours.
-                    </p>
-
-                    <select aria-label="Choose a discussion topic" disabled>
-                        <option>Choose a topic</option>
-                        <option>Stress & Anxiety</option>
-                        <option>School & Work</option>
-                        <option>Relationships</option>
-                        <option>Family</option>
-                        <option>Self-Confidence</option>
-                        <option>Everyday Life</option>
-                    </select>
-
-                    <textarea
-                        placeholder="What's been on your mind lately?"
-                        aria-label="Write your experience"
-                        disabled
-                    ></textarea>
-
-                    <button class="share-button" type="button" disabled>
-                        Posting Feature Coming Soon
-                    </button>
-                </div>
-
-                <div class="community-box">
-                    <h3>Community Conversations</h3>
-
-                    <div class="sample-post">
-                        <h4>Feeling overwhelmed with school lately</h4>
-                        <span class="post-category">School & Work · Example post</span>
-
-                        <p>
-                            I've been trying to balance school, work,
-                            and everything else. Some days it feels
-                            like there's just not enough time.
-                        </p>
-
-                        <div class="comment">
-                            <strong>Example comment:</strong>
-                            I completely understand. Taking things
-                            one day at a time has helped me.
-                        </div>
-                    </div>
-
-                    <div class="sample-post">
-                        <h4>Learning to make time for myself</h4>
-                        <span class="post-category">Everyday Life · Example post</span>
-
-                        <p>
-                            I spend so much time worrying about
-                            everything I need to do that I sometimes
-                            forget to take a break.
-                        </p>
-
-                        <div class="comment">
-                            <strong>Example comment:</strong>
-                            It's okay to slow down. You deserve
-                            time for yourself, too.
-                        </div>
-                    </div>
-
-                </div>
-
-                <p class="community-note">
-                    This is intended to be a supportive space.
-                    Please respect other people's experiences and
-                    avoid sharing private information. Community
-                    posting and comments are not active yet.
-                    If you are in immediate danger or need urgent
-                    support, please contact emergency services.
-                </p>
-
-            </div>
-
         </section>
 
     </main>
 
     <footer>
-        <p>A Little Space | A place to pause, recharge, and take care of yourself.</p>
+        <p>&copy; 2026 A Little Space | Taylor</p>
     </footer>
 
 </body>
