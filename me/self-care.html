@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little Space | Self-Care</title>
+    <title>A Little Space | My Interests</title>
 
     <style>
         * {
@@ -65,69 +65,84 @@
         }
 
         .intro p {
-            max-width: 650px;
+            max-width: 700px;
             margin: auto;
             line-height: 1.7;
         }
 
-        .selfcare-layout {
-            display: grid;
-            grid-template-columns: 1fr 1.2fr 1fr;
-            gap: 25px;
+        .interests {
+            max-width: 1150px;
+            margin: auto;
             padding: 45px 7%;
-            align-items: start;
         }
 
-        .idea-box {
+        .interest-section {
             background-color: #e9eddf;
-            padding: 25px;
+            padding: 28px;
             border-radius: 6px;
+            margin-bottom: 28px;
         }
 
-        .idea-box h2 {
+        .interest-section h2 {
             font-family: Georgia, serif;
-            font-size: 23px;
+            font-size: 26px;
             font-weight: normal;
             margin-top: 0;
         }
 
-        .idea-box ul {
-            padding-left: 20px;
+        .interest-section p {
+            line-height: 1.7;
         }
 
-        .idea-box li {
-            margin-bottom: 14px;
+        .interest-section li {
+            margin-bottom: 12px;
             line-height: 1.6;
         }
 
-        .image-area img {
-            width: 100%;
-            height: 230px;
-            object-fit: cover;
-            border-radius: 5px;
-            margin-bottom: 12px;
+        .interest-section ol,
+        .interest-section ul {
+            padding-left: 25px;
         }
 
-        .image-area img:last-child {
-            height: 160px;
+        .interest-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
         }
 
-        .reminder {
+        .interest-card {
             background-color: #dce3d3;
-            text-align: center;
-            padding: 35px 20px;
-            margin: 0 7% 45px;
+            padding: 22px;
             border-radius: 6px;
         }
 
-        .reminder h2 {
+        .interest-card h3 {
+            font-family: Georgia, serif;
+            font-size: 21px;
+            font-weight: normal;
+        }
+
+        .interest-card p {
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .closing {
+            text-align: center;
+            padding: 35px 20px;
+            background-color: #a9ba99;
+        }
+
+        .closing h2 {
             font-family: Georgia, serif;
             font-weight: normal;
             font-size: 27px;
         }
 
-        .reminder p {
+        .closing p {
             line-height: 1.7;
+            max-width: 650px;
+            margin: auto;
         }
 
         footer {
@@ -146,12 +161,8 @@
                 justify-content: center;
             }
 
-            .selfcare-layout {
+            .interest-grid {
                 grid-template-columns: 1fr;
-            }
-
-            .image-area img {
-                height: 250px;
             }
         }
     </style>
@@ -164,73 +175,107 @@
 
         <nav>
             <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="self-care.html">Self-Care</a>
-            <a href="stress.html">Stress & Everyday Life</a>
-            <a href="resources.html">Helpful Resources</a>
+            <a href="about.html">About Me</a>
+            <a href="self-care.html">My Interests</a>
+            <a href="stress.html">My Resume</a>
+            <a href="resources.html">My Photos</a>
         </nav>
     </header>
 
     <main>
         <section class="intro">
-            <h1>A Little Time for You</h1>
+            <h1>My Interests</h1>
             <p>
-                Taking care of yourself does not have to mean making
-                big changes. Sometimes the smallest things can help
-                you feel more relaxed, refreshed, and balanced.
+                There are a lot of things I enjoy doing and learning
+                about. From reading and music to psychology and
+                spending time outside, my interests are a big part
+                of who I am.
             </p>
         </section>
 
-        <section class="selfcare-layout">
+        <section class="interests">
 
-            <div class="idea-box">
-                <h2>Little Ways to Care for Yourself</h2>
+            <div class="interest-section">
+                <h2>Things I Enjoy</h2>
+                <p>
+                    Some of my favorite ways to spend my free time
+                    include:
+                </p>
+
                 <ul>
-                    <li>Take a short walk outside.</li>
-                    <li>Listen to music you enjoy.</li>
-                    <li>Take a break from your phone.</li>
-                    <li>Get enough rest and sleep.</li>
-                    <li>Spend time doing something you love.</li>
+                    <li>Reading thrillers and psychological books.</li>
+                    <li>Listening to music and discovering new songs.</li>
+                    <li>Spending time outside and going for walks.</li>
+                    <li>Taking pictures and saving favorite memories.</li>
+                    <li>Spending time with friends and family.</li>
                 </ul>
             </div>
 
-            <div class="image-area">
-                <img
-                    src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1000&q=80"
-                    alt="A peaceful meditation space"
-                >
+            <div class="interest-section">
+                <h2>My Interest in Psychology</h2>
+                <p>
+                    Psychology is something I would like to continue
+                    learning about. I find it interesting to understand
+                    how people think, feel, and behave.
+                </p>
 
-                <img
-                    src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=80"
-                    alt="Sunrise over a quiet landscape"
-                >
+                <ol>
+                    <li>Learning about human behavior.</li>
+                    <li>Understanding emotions and feelings.</li>
+                    <li>Exploring how memories affect people.</li>
+                    <li>Learning about mental health.</li>
+                    <li>Understanding how people develop and change.</li>
+                </ol>
             </div>
 
-            <div class="idea-box">
-                <h2>Need a Reset?</h2>
-                <ul>
-                    <li>Take a few slow, deep breaths.</li>
-                    <li>Stretch your body for a few minutes.</li>
-                    <li>Drink some water.</li>
-                    <li>Write down what's on your mind.</li>
-                    <li>Give yourself permission to slow down.</li>
-                </ul>
+            <div class="interest-section">
+                <h2>Other Things I'm Interested In</h2>
+
+                <div class="interest-grid">
+                    <div class="interest-card">
+                        <h3>Music</h3>
+                        <p>
+                            I enjoy listening to different kinds of
+                            music, finding new artists, and having
+                            music playing throughout my day.
+                        </p>
+                    </div>
+
+                    <div class="interest-card">
+                        <h3>Style and Creativity</h3>
+                        <p>
+                            I like exploring different styles,
+                            putting outfits together, photography,
+                            and creative projects.
+                        </p>
+                    </div>
+
+                    <div class="interest-card">
+                        <h3>Personal Growth</h3>
+                        <p>
+                            I enjoy learning new things, becoming
+                            more independent, and working toward
+                            my future goals.
+                        </p>
+                    </div>
+                </div>
             </div>
 
         </section>
 
-        <section class="reminder">
-            <h2>Remember to Make Time for Yourself</h2>
+        <section class="closing">
+            <h2>Always Learning Something New</h2>
             <p>
-                Self-care looks different for everyone. You do not
-                have to do everything at once. Start small and find
-                what makes you feel your best.
+                My interests will probably continue to change as
+                I get older and experience new things. I think
+                trying new activities and learning about different
+                subjects is part of what makes life interesting.
             </p>
         </section>
     </main>
 
     <footer>
-        <p>A Little Space | A place to pause, recharge, and take care of yourself.</p>
+        <p>&copy; 2026 A Little Space | Taylor</p>
     </footer>
 
 </body>
