@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -54,16 +54,17 @@
         .hero {
             display: flex;
             align-items: center;
-            gap: 50px;
-            padding: 65px 10%;
+            justify-content: center;
+            gap: 55px;
+            padding: 45px 10%;
             background-color: #a9ba99;
-            min-height: 480px;
+            min-height: 420px;
         }
 
         .hero img {
-            width: 48%;
-            max-width: 500px;
-            height: auto;
+            width: 40%;
+            max-width: 380px;
+            height: 320px;
             object-fit: contain;
             border-radius: 5px;
         }
@@ -135,7 +136,8 @@
 
             .hero img {
                 width: 100%;
-                height: auto;
+                max-width: 380px;
+                height: 300px;
             }
 
             .hero h1 {
@@ -161,7 +163,10 @@
 
     <main>
         <section class="hero">
-            <img src="my-photo.png" alt="Photo of Taylor">
+            <img
+                src="my-photo.png"
+                alt="Photo of Taylor"
+            >
 
             <div class="hero-text">
                 <h1>A Little About Me</h1>
@@ -195,4 +200,3 @@
 
 </body>
 </html>
-```
