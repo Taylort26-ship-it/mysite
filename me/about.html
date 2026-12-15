@@ -5,42 +5,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | Taylor</title>
-
     <link rel="stylesheet" href="style.css">
 
     <style>
-        main section.about {
+        main {
+            width: 100%;
+            max-width: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        main > .about {
             display: flex;
             align-items: center;
             gap: 45px;
-            width: auto;
-            padding: 55px 10%;
+            width: calc(100% - 36px);
+            max-width: none;
             margin: 20px 18px;
-            background-color: #c5b39a;
+            padding: 55px 7%;
+            background: #c5b39a;
             border-radius: 24px;
             border: 1px solid white;
             position: relative;
-            box-sizing: border-box;
         }
 
-        main section.about .about-text {
+        .about-text {
             flex: 1;
             min-width: 0;
         }
 
-        main section.about h1 {
+        .about h1 {
             font-family: Georgia, serif;
             font-size: 40px;
             font-weight: normal;
             margin-top: 0;
         }
 
-        main section.about p {
+        .about p {
             font-size: 16px;
             line-height: 1.8;
         }
 
-        main section.about .about-images {
+        .about-images {
             flex: 1;
             min-width: 0;
             display: grid;
@@ -48,32 +54,32 @@
             gap: 14px;
         }
 
-        main section.about .about-images img {
+        .about-images img {
             width: 100%;
             height: 190px;
             object-fit: cover;
             border-radius: 18px;
             border: 5px solid #eee4d6;
-            box-shadow: 0 5px 12px rgba(70,55,40,0.12);
+            box-shadow: 0 5px 12px rgba(70, 55, 40, 0.12);
         }
 
-        main section.about .about-images img:first-child {
+        .about-images img:first-child {
             grid-column: span 2;
             height: 260px;
             object-position: center 20%;
         }
 
-        main section.about .about-images img:last-child {
+        .about-images img:last-child {
             object-position: center 60%;
         }
 
-        main section.story {
+        .story {
             max-width: 1000px;
             margin: auto;
             padding: 50px 8%;
         }
 
-        main section.story h2 {
+        .story h2 {
             font-family: Georgia, serif;
             font-size: 30px;
             font-weight: normal;
@@ -81,7 +87,7 @@
             color: #65513e;
         }
 
-        main section.story h2::after {
+        .story h2::after {
             content: "";
             display: block;
             width: 65px;
@@ -90,19 +96,19 @@
             margin: 15px auto 0;
         }
 
-        main section.story p {
+        .story p {
             font-size: 16px;
             line-height: 1.8;
             margin-bottom: 22px;
         }
 
         @media (max-width: 700px) {
-            main section.about {
+            main > .about {
                 flex-direction: column;
                 padding: 40px 7%;
             }
 
-            main section.about .about-images {
+            .about-images {
                 width: 100%;
             }
         }
@@ -111,99 +117,67 @@
 
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About Me</a>
-            <a href="self-care.html">My Interests</a>
-            <a href="stress.html">My Resume</a>
-            <a href="resources.html">My Photos</a>
-        </nav>
-    </header>
+<header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="self-care.html">My Interests</a>
+        <a href="stress.html">My Resume</a>
+        <a href="resources.html">My Photos</a>
+    </nav>
+</header>
 
-    <main>
+<main>
 
-        <section class="about">
-            <div class="about-text">
-                <h1>About Me</h1>
+    <section class="about">
 
-                <p>
-                    Hi! I'm Taylor. I'm currently a second-year college
-                    student at Wor-Wic Community College, working toward
-                    my associate degree. I'm still figuring out exactly
-                    what I want my future to look like, but I know I want
-                    to keep learning and exploring different opportunities.
-                    I've always been interested in understanding people
-                    and the world around me, and I enjoy discovering new
-                    things about myself along the way. This website is a
-                    little place where I can share my background, interests,
-                    experiences, and some of the things that make me who I am.
-                </p>
-
-                <p>
-                    One of the subjects I'm most interested in is
-                    psychology. I find it interesting how people think,
-                    why they act certain ways, and how different experiences
-                    can shape someone's life. It's something I would like
-                    to learn more about as I continue through college.
-                    I haven't decided exactly what career path I want to
-                    follow yet, but psychology and possibly working in a
-                    field related to mental health are directions I'd
-                    like to explore.
-                </p>
-            </div>
-
-            <div class="about-images">
-                <img src="about1.jpg" alt="A personal photo of Taylor">
-                <img src="about2.jpg" alt="A personal photo of Taylor">
-                <img src="about3.jpg" alt="A photo of food Taylor enjoys">
-            </div>
-        </section>
-
-        <section class="story">
-            <h2>My Story</h2>
+        <div class="about-text">
+            <h1>About Me</h1>
 
             <p>
-                My path through school has been a little different
-                from the usual. I graduated from high school in 2025
-                and started college soon after. I worked hard to
-                finish school early, and that experience taught me
-                a lot about responsibility and staying focused on
-                my goals.
+                Hi! I'm Taylor. I'm currently a second-year college student at Wor-Wic Community College, working toward my associate degree. I'm still figuring out exactly what I want my future to look like, but I know I want to keep learning and exploring different opportunities. I've always been interested in understanding people and the world around me, and I enjoy discovering new things about myself along the way. This website is a little place where I can share my background, interests, experiences, and some of the things that make me who I am.
             </p>
 
             <p>
-                Work has also been a big part of my experience.
-                I've worked in the restaurant industry in several
-                different roles, including serving, hosting, food
-                running, and management. These jobs have helped me
-                become better at communicating with people, working
-                with a team, multitasking, and handling busy situations.
+                One of the subjects I'm most interested in is psychology. I find it interesting how people think, why they act certain ways, and how different experiences can shape someone's life. It's something I would like to learn more about as I continue through college. I haven't decided exactly what career path I want to follow yet, but psychology and possibly working in a field related to mental health are directions I'd like to explore.
             </p>
+        </div>
 
-            <p>
-                Outside of school and work, I enjoy having time to
-                relax and do things I like. I enjoy reading, listening
-                to music, spending time outside, and finding new
-                interests. I also like learning new things and
-                discovering what I might want to do in the future.
-            </p>
+        <div class="about-images">
+            <img src="about1.jpg" alt="A personal photo of Taylor">
+            <img src="about2.jpg" alt="A personal photo of Taylor">
+            <img src="about3.jpg" alt="A photo of food Taylor enjoys">
+        </div>
 
-            <p>
-                Right now, one of my biggest goals is to finish my
-                degree and continue my education. I don't have every
-                part of my future figured out yet, but I'm looking
-                forward to gaining new experiences, learning more
-                about myself, and working toward something I'm
-                passionate about.
-            </p>
-        </section>
+    </section>
 
-    </main>
+    <section class="story">
 
-    <footer>
-        <p>&copy; 2026 A Little Space | Taylor</p>
-    </footer>
+        <h2>My Story</h2>
+
+        <p>
+            My path through school has been a little different from the usual. I graduated from high school in 2025 and started college soon after. I worked hard to finish school early, and that experience taught me a lot about responsibility and staying focused on my goals.
+        </p>
+
+        <p>
+            Work has also been a big part of my experience. I've worked in the restaurant industry in several different roles, including serving, hosting, food running, and management. These jobs have helped me become better at communicating with people, working with a team, multitasking, and handling busy situations.
+        </p>
+
+        <p>
+            Outside of school and work, I enjoy having time to relax and do things I like. I enjoy reading, listening to music, spending time outside, and finding new interests. I also like learning new things and discovering what I might want to do in the future.
+        </p>
+
+        <p>
+            Right now, one of my biggest goals is to finish my degree and continue my education. I don't have every part of my future figured out yet, but I'm looking forward to gaining new experiences, learning more about myself, and working toward something I'm passionate about.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 A Little Space | Taylor</p>
+</footer>
 
 </body>
 </html>
