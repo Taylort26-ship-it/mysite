@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little Space | Home</title>
+    <title>Home | Taylor</title>
 
     <style>
         * {
@@ -14,40 +14,37 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background-color: #f7f5ed;
-            color: #3d4938;
+            background-color: #f4eee4;
+            color: #514638;
         }
 
         header {
-            background-color: #e9eddf;
+            background-color: #e8ddcc;
             padding: 22px 5%;
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             align-items: center;
             flex-wrap: wrap;
             gap: 15px;
-        }
-
-        .logo {
-            font-family: Georgia, serif;
-            font-size: 25px;
-            color: #40523a;
-            text-decoration: none;
+            margin: 12px 18px 0;
+            border-radius: 18px;
         }
 
         nav {
             display: flex;
-            gap: 20px;
+            gap: 25px;
             flex-wrap: wrap;
+            justify-content: center;
         }
 
         nav a {
-            color: #40523a;
+            color: #514638;
             text-decoration: none;
             font-size: 14px;
         }
 
         nav a:hover {
+            color: #9a7055;
             text-decoration: underline;
         }
 
@@ -57,16 +54,21 @@
             justify-content: center;
             gap: 55px;
             padding: 45px 10%;
-            background-color: #a9ba99;
+            background-color: #c5b39a;
             min-height: 420px;
+            margin: 20px 18px;
+            border-radius: 24px;
         }
 
         .hero img {
-            width: 40%;
-            max-width: 380px;
-            height: 320px;
+            width: 32%;
+            max-width: 320px;
+            height: 360px;
             object-fit: contain;
-            border-radius: 5px;
+            background-color: #eee4d6;
+            padding: 10px;
+            border-radius: 22px;
+            box-shadow: 0 5px 15px rgba(70, 55, 40, 0.12);
         }
 
         .hero-text {
@@ -79,6 +81,7 @@
             font-weight: normal;
             line-height: 1.2;
             margin-top: 0;
+            color: #514638;
         }
 
         .hero p {
@@ -88,12 +91,17 @@
 
         .button {
             display: inline-block;
-            background-color: #e9eddf;
-            color: #40523a;
+            background-color: #eee4d6;
+            color: #514638;
             padding: 12px 22px;
-            border-radius: 4px;
+            border-radius: 25px;
             text-decoration: none;
             margin-top: 12px;
+            transition: background-color 0.2s ease;
+        }
+
+        .button:hover {
+            background-color: #dfcbb2;
         }
 
         .welcome {
@@ -107,6 +115,18 @@
             font-family: Georgia, serif;
             font-size: 30px;
             font-weight: normal;
+            color: #65513e;
+            margin-bottom: 12px;
+        }
+
+        .welcome h2::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 3px;
+            background-color: #a58b6e;
+            border-radius: 10px;
+            margin: 15px auto 0;
         }
 
         .welcome p {
@@ -114,10 +134,12 @@
         }
 
         footer {
-            background-color: #e9eddf;
+            background-color: #e8ddcc;
             text-align: center;
             padding: 22px;
             font-size: 13px;
+            margin: 0 18px 12px;
+            border-radius: 18px;
         }
 
         @media (max-width: 700px) {
@@ -127,21 +149,27 @@
 
             nav {
                 justify-content: center;
+                gap: 15px;
             }
 
             .hero {
                 flex-direction: column;
                 padding: 40px 7%;
+                gap: 30px;
             }
 
             .hero img {
-                width: 100%;
-                max-width: 380px;
-                height: 300px;
+                width: 85%;
+                max-width: 320px;
+                height: 340px;
             }
 
             .hero h1 {
                 font-size: 34px;
+            }
+
+            .hero-text {
+                text-align: center;
             }
         }
     </style>
@@ -150,8 +178,6 @@
 <body>
 
     <header>
-        <a class="logo" href="index.html">A Little Space</a>
-
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
