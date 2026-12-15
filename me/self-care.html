@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little Space | My Interests</title>
+    <title>My Interests | Taylor</title>
 
     <style>
         * {
@@ -14,47 +14,48 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background-color: #f7f5ed;
-            color: #3d4938;
+            background-color: #f4eee4;
+            color: #514638;
         }
 
         header {
-            background-color: #e9eddf;
+            background-color: #e8ddcc;
             padding: 22px 5%;
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             align-items: center;
             flex-wrap: wrap;
             gap: 15px;
-        }
-
-        .logo {
-            font-family: Georgia, serif;
-            font-size: 25px;
-            color: #40523a;
-            text-decoration: none;
+            margin: 12px 18px 0;
+            border-radius: 18px;
+            border: 1px solid white;
         }
 
         nav {
             display: flex;
-            gap: 20px;
+            gap: 25px;
             flex-wrap: wrap;
+            justify-content: center;
         }
 
         nav a {
-            color: #40523a;
+            color: #514638;
             text-decoration: none;
             font-size: 14px;
         }
 
         nav a:hover {
+            color: #9a7055;
             text-decoration: underline;
         }
 
         .intro {
             text-align: center;
-            background-color: #a9ba99;
-            padding: 45px 20px;
+            background-color: #c5b39a;
+            padding: 50px 20px;
+            margin: 20px 18px;
+            border-radius: 24px;
+            border: 1px solid white;
         }
 
         .intro h1 {
@@ -70,6 +71,15 @@
             line-height: 1.7;
         }
 
+        .intro h1::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 1px;
+            background-color: white;
+            margin: 15px auto 0;
+        }
+
         .interests {
             max-width: 1150px;
             margin: auto;
@@ -77,9 +87,10 @@
         }
 
         .interest-section {
-            background-color: #e9eddf;
+            background-color: #e8ddcc;
             padding: 28px;
-            border-radius: 6px;
+            border-radius: 20px;
+            border: 1px solid white;
             margin-bottom: 28px;
         }
 
@@ -88,6 +99,7 @@
             font-size: 26px;
             font-weight: normal;
             margin-top: 0;
+            color: #65513e;
         }
 
         .interest-section p {
@@ -104,6 +116,10 @@
             padding-left: 25px;
         }
 
+        .interest-section li::marker {
+            color: #9a8065;
+        }
+
         .interest-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -111,15 +127,17 @@
         }
 
         .interest-card {
-            background-color: #dce3d3;
+            background-color: #d8d8c5;
             padding: 22px;
-            border-radius: 6px;
+            border-radius: 18px;
+            border: 1px solid rgba(255,255,255,0.9);
         }
 
         .interest-card h3 {
             font-family: Georgia, serif;
             font-size: 21px;
             font-weight: normal;
+            color: #65513e;
         }
 
         .interest-card p {
@@ -129,14 +147,26 @@
 
         .closing {
             text-align: center;
-            padding: 35px 20px;
-            background-color: #a9ba99;
+            padding: 40px 20px;
+            background-color: #c5b39a;
+            margin: 0 18px 20px;
+            border-radius: 24px;
+            border: 1px solid white;
         }
 
         .closing h2 {
             font-family: Georgia, serif;
             font-weight: normal;
             font-size: 27px;
+        }
+
+        .closing h2::after {
+            content: "";
+            display: block;
+            width: 55px;
+            height: 1px;
+            background-color: white;
+            margin: 14px auto;
         }
 
         .closing p {
@@ -146,19 +176,18 @@
         }
 
         footer {
-            background-color: #e9eddf;
+            background-color: #e8ddcc;
             text-align: center;
             padding: 22px;
             font-size: 13px;
+            margin: 0 18px 12px;
+            border-radius: 18px;
+            border: 1px solid white;
         }
 
         @media (max-width: 750px) {
-            header {
-                justify-content: center;
-            }
-
             nav {
-                justify-content: center;
+                gap: 15px;
             }
 
             .interest-grid {
@@ -171,8 +200,6 @@
 <body>
 
     <header>
-        <a class="logo" href="index.html">A Little Space</a>
-
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
