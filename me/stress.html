@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A Little Space | My Resume</title>
+    <title>My Resume | Taylor</title>
 
     <style>
         * {
@@ -14,47 +14,48 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background-color: #f7f5ed;
-            color: #3d4938;
+            background-color: #f4eee4;
+            color: #514638;
         }
 
         header {
-            background-color: #e9eddf;
+            background-color: #e8ddcc;
             padding: 22px 5%;
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             align-items: center;
             flex-wrap: wrap;
             gap: 15px;
-        }
-
-        .logo {
-            font-family: Georgia, serif;
-            font-size: 25px;
-            color: #40523a;
-            text-decoration: none;
+            margin: 12px 18px 0;
+            border-radius: 18px;
+            border: 1px solid white;
         }
 
         nav {
             display: flex;
-            gap: 20px;
+            gap: 25px;
             flex-wrap: wrap;
+            justify-content: center;
         }
 
         nav a {
-            color: #40523a;
+            color: #514638;
             text-decoration: none;
             font-size: 14px;
         }
 
         nav a:hover {
+            color: #9a7055;
             text-decoration: underline;
         }
 
         .intro {
             text-align: center;
-            background-color: #a9ba99;
+            background-color: #c5b39a;
             padding: 45px 20px;
+            margin: 20px 18px;
+            border-radius: 24px;
+            border: 1px solid white;
         }
 
         .intro h1 {
@@ -62,6 +63,15 @@
             font-size: 38px;
             font-weight: normal;
             margin: 0 0 12px;
+        }
+
+        .intro h1::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 1px;
+            background-color: white;
+            margin: 15px auto 0;
         }
 
         .intro p {
@@ -84,7 +94,8 @@
             font-family: Georgia, serif;
             font-size: 27px;
             font-weight: normal;
-            border-bottom: 2px solid #a9ba99;
+            color: #65513e;
+            border-bottom: 1px solid #a58b6e;
             padding-bottom: 10px;
             margin-bottom: 20px;
         }
@@ -93,15 +104,16 @@
             display: grid;
             grid-template-columns: 180px 1fr;
             gap: 25px;
-            padding: 20px;
+            padding: 22px;
             margin-bottom: 15px;
-            background-color: #e9eddf;
-            border-radius: 6px;
+            background-color: #e8ddcc;
+            border-radius: 18px;
+            border: 1px solid white;
         }
 
         .resume-date {
             font-weight: bold;
-            color: #596b50;
+            color: #806c54;
             line-height: 1.6;
         }
 
@@ -109,6 +121,7 @@
             font-family: Georgia, serif;
             font-size: 21px;
             font-weight: normal;
+            color: #65513e;
             margin: 0 0 8px;
         }
 
@@ -122,33 +135,41 @@
             line-height: 1.7;
         }
 
+        .resume-details li {
+            margin-bottom: 6px;
+        }
+
+        .resume-details li::marker {
+            color: #9a8065;
+        }
+
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
+            gap: 15px;
         }
 
         .skill {
-            background-color: #e9eddf;
-            padding: 15px;
-            border-radius: 6px;
+            background-color: #d8d8c5;
+            padding: 18px;
+            border-radius: 16px;
+            border: 1px solid white;
             text-align: center;
         }
 
         footer {
-            background-color: #e9eddf;
+            background-color: #e8ddcc;
             text-align: center;
             padding: 22px;
             font-size: 13px;
+            margin: 0 18px 12px;
+            border-radius: 18px;
+            border: 1px solid white;
         }
 
         @media (max-width: 750px) {
-            header {
-                justify-content: center;
-            }
-
             nav {
-                justify-content: center;
+                gap: 15px;
             }
 
             .resume-row {
@@ -166,8 +187,6 @@
 <body>
 
     <header>
-        <a class="logo" href="index.html">A Little Space</a>
-
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
