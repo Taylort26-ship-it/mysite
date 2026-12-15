@@ -1,1 +1,356 @@
 
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4eee4;
+    color: #514638;
+}
+
+header {
+    background-color: #e8ddcc;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 12px 18px 0;
+    border-radius: 18px;
+    box-shadow: inset 0 -1px 0 rgba(255,255,255,0.8);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    color: #514638;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #9a7055;
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #e8ddcc;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+    margin: 0 18px 12px;
+    border-radius: 18px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.8);
+}
+
+/* Homepage */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    padding: 45px 10%;
+    background-color: #c5b39a;
+    min-height: 420px;
+    margin: 20px 18px;
+    border-radius: 24px;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.7);
+}
+
+.vine {
+    position: absolute;
+    width: 120px;
+    height: 150px;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.vine-top {
+    top: 8px;
+    right: 12px;
+    transform: rotate(15deg);
+}
+
+.vine-bottom {
+    bottom: 5px;
+    left: 12px;
+    transform: rotate(195deg);
+}
+
+.vine::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 125px;
+    background-color: rgba(255,255,255,0.85);
+    border-radius: 50%;
+    left: 60px;
+    top: 12px;
+    transform: rotate(35deg);
+}
+
+.leaf {
+    position: absolute;
+    width: 23px;
+    height: 12px;
+    border: 1.5px solid rgba(255,255,255,0.9);
+    border-radius: 100% 0 100% 0;
+}
+
+.leaf-one {
+    top: 30px;
+    left: 35px;
+    transform: rotate(25deg);
+}
+
+.leaf-two {
+    top: 55px;
+    left: 66px;
+    transform: rotate(205deg);
+}
+
+.leaf-three {
+    top: 78px;
+    left: 24px;
+    transform: rotate(20deg);
+}
+
+.leaf-four {
+    top: 103px;
+    left: 61px;
+    transform: rotate(205deg);
+}
+
+.hero img {
+    position: relative;
+    z-index: 1;
+    width: 32%;
+    max-width: 320px;
+    height: 360px;
+    object-fit: contain;
+    background-color: #eee4d6;
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.85);
+    border-radius: 22px;
+    box-shadow: 0 5px 15px rgba(70,55,40,0.12);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1;
+    max-width: 450px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    line-height: 1.2;
+    margin-top: 0;
+    color: #514638;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.button {
+    display: inline-block;
+    background-color: #eee4d6;
+    color: #514638;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 12px;
+    border: 1px solid rgba(255,255,255,0.8);
+    transition: background-color 0.2s ease;
+}
+
+.button:hover {
+    background-color: #dfcbb2;
+}
+
+.welcome {
+    text-align: center;
+    padding: 55px 20px;
+    max-width: 750px;
+    margin: auto;
+    position: relative;
+}
+
+.welcome h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    color: #65513e;
+    margin-bottom: 12px;
+}
+
+.welcome h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 2px;
+    background-color: #a58b6e;
+    border-radius: 10px;
+    margin: 15px auto 0;
+}
+
+.welcome p {
+    line-height: 1.8;
+}
+
+/* Other page styling */
+
+.page-intro {
+    background-color: #c5b39a;
+    text-align: center;
+    padding: 55px 20px;
+    border-bottom: 3px solid white;
+    border-radius: 24px;
+    margin: 20px 18px;
+}
+
+.page-intro h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #65513e;
+    margin: 0 0 15px;
+}
+
+.page-intro p {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.photos-section,
+.about,
+.interests-section,
+.resume-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.photo-card {
+    background-color: #e8ddcc;
+    padding: 18px;
+    border-radius: 20px;
+    text-align: center;
+    border: 3px solid white;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    border: 5px solid #eee4d6;
+    display: block;
+}
+
+.photo-card h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #65513e;
+    margin: 18px 0 8px;
+}
+
+.photo-card p {
+    line-height: 1.6;
+    margin: 0;
+    padding: 0 5px 5px;
+}
+
+.about-images img,
+.about img {
+    border: 5px solid #eee4d6;
+    border-radius: 18px;
+}
+
+h2,
+h3 {
+    color: #65513e;
+}
+
+.interest-card,
+.resume-row,
+.skill-card {
+    background-color: #e8ddcc;
+    border: 2px solid white;
+    border-radius: 18px;
+    padding: 18px;
+}
+
+/* Smaller screens */
+
+@media (max-width: 750px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: 240px;
+    }
+}
+
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+        padding: 40px 7%;
+        gap: 30px;
+    }
+
+    .hero img {
+        width: 85%;
+        max-width: 320px;
+        height: 340px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .vine {
+        transform: scale(0.7);
+        opacity: 0.5;
+    }
+
+    .vine-bottom {
+        transform: rotate(195deg) scale(0.7);
+    }
+}
