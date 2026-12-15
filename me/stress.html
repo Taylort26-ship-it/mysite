@@ -52,22 +52,22 @@
         }
 
         .intro {
-            background-color: #a9ba99;
             text-align: center;
-            padding: 50px 20px;
+            background-color: #a9ba99;
+            padding: 45px 20px;
         }
 
         .intro h1 {
             font-family: Georgia, serif;
             font-size: 38px;
             font-weight: normal;
-            margin: 0 0 15px;
+            margin: 0 0 12px;
         }
 
         .intro p {
             max-width: 750px;
             margin: auto;
-            line-height: 1.8;
+            line-height: 1.7;
         }
 
         .resume {
@@ -76,74 +76,63 @@
             padding: 45px 7%;
         }
 
-        .resume h2 {
+        .resume-section {
+            margin-bottom: 35px;
+        }
+
+        .resume-section h2 {
             font-family: Georgia, serif;
-            font-size: 29px;
+            font-size: 27px;
             font-weight: normal;
-            margin-bottom: 25px;
+            border-bottom: 2px solid #a9ba99;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
         }
 
         .resume-row {
             display: grid;
-            grid-template-columns: 190px 1fr;
+            grid-template-columns: 180px 1fr;
             gap: 25px;
-            padding: 25px 0;
-            border-bottom: 1px solid #d3dacb;
+            padding: 20px;
+            margin-bottom: 15px;
+            background-color: #e9eddf;
+            border-radius: 6px;
         }
 
-        .date {
+        .resume-date {
             font-weight: bold;
-            color: #66775b;
-            line-height: 1.7;
+            color: #596b50;
+            line-height: 1.6;
         }
 
-        .details h3 {
+        .resume-details h3 {
             font-family: Georgia, serif;
             font-size: 21px;
             font-weight: normal;
-            margin: 0 0 10px;
+            margin: 0 0 8px;
         }
 
-        .details p {
-            line-height: 1.7;
-            margin: 8px 0;
+        .resume-details p {
+            line-height: 1.6;
+            margin: 6px 0;
         }
 
-        .details ul {
+        .resume-details ul {
             padding-left: 20px;
-        }
-
-        .details li {
             line-height: 1.7;
-            margin-bottom: 8px;
-        }
-
-        .skills {
-            background-color: #e9eddf;
-            padding: 40px 8%;
-        }
-
-        .skills h2 {
-            font-family: Georgia, serif;
-            font-size: 29px;
-            font-weight: normal;
-            text-align: center;
-            margin-top: 0;
         }
 
         .skills-grid {
-            max-width: 900px;
-            margin: 25px auto 0;
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
         }
 
         .skill {
-            background-color: #f7f5ed;
-            padding: 18px;
+            background-color: #e9eddf;
+            padding: 15px;
+            border-radius: 6px;
             text-align: center;
-            border-radius: 5px;
         }
 
         footer {
@@ -153,7 +142,7 @@
             font-size: 13px;
         }
 
-        @media (max-width: 700px) {
+        @media (max-width: 750px) {
             header {
                 justify-content: center;
             }
@@ -168,7 +157,7 @@
             }
 
             .skills-grid {
-                grid-template-columns: 1fr 1fr;
+                grid-template-columns: 1fr;
             }
         }
     </style>
@@ -193,115 +182,118 @@
         <section class="intro">
             <h1>My Resume</h1>
             <p>
-                I am a dependable and hardworking college student
-                looking for opportunities to grow and gain new
-                experience. I am interested in positions where I
-                can use my organization, attention to detail,
-                teamwork, and ability to learn quickly.
+                I am a dependable and motivated person with experience
+                in customer service, restaurant work, and childcare.
+                I enjoy learning new skills, working with others, and
+                taking on new responsibilities. I am open to opportunities
+                where I can continue growing and gaining experience.
             </p>
         </section>
 
-        <section class="resume">
+        <div class="resume">
 
-            <h2>Work Experience</h2>
+            <section class="resume-section">
+                <h2>Work Experience</h2>
 
-            <div class="resume-row">
-                <div class="date">
-                    November 2024 – 2026
+                <div class="resume-row">
+                    <div class="resume-date">
+                        November 2024 – 2026
+                    </div>
+
+                    <div class="resume-details">
+                        <h3>Mogan's Oyster House</h3>
+                        <p><strong>Restaurant Team Member / Assistant Manager</strong></p>
+                        <ul>
+                            <li>Worked in different restaurant positions, including serving, hosting, and expo.</li>
+                            <li>Helped customers, answered questions, and handled orders and payments.</li>
+                            <li>Assisted with food running, cleaning, and keeping the restaurant organized.</li>
+                            <li>Helped with team responsibilities and management tasks.</li>
+                            <li>Worked in a fast-paced environment while keeping up with customer needs.</li>
+                        </ul>
+                    </div>
                 </div>
 
-                <div class="details">
-                    <h3>Mogan's Oyster House</h3>
-                    <p><strong>Positions:</strong> Assistant Manager, Server, Expo, and Hostess</p>
+                <div class="resume-row">
+                    <div class="resume-date">
+                        Summers 2023 – 2025
+                    </div>
 
-                    <ul>
-                        <li>Provided customer service and helped resolve guest concerns.</li>
-                        <li>Handled reservations, orders, payments, and the Toast POS system.</li>
-                        <li>Assisted with cash drawers, deposits, and staff earnings.</li>
-                        <li>Helped supervise employees and keep daily operations organized.</li>
-                        <li>Worked in a fast-paced environment while managing multiple responsibilities.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="resume-row">
-                <div class="date">
-                    Summers 2023 – 2025
+                    <div class="resume-details">
+                        <h3>Private Childcare</h3>
+                        <p><strong>Nanny / Childcare Provider</strong></p>
+                        <ul>
+                            <li>Provided care and supervision for children.</li>
+                            <li>Helped with daily routines and activities.</li>
+                            <li>Created a safe and positive environment.</li>
+                            <li>Practiced patience, responsibility, and communication.</li>
+                        </ul>
+                    </div>
                 </div>
 
-                <div class="details">
-                    <h3>Private Childcare</h3>
-                    <p><strong>Position:</strong> Nanny / Childcare Provider</p>
+                <div class="resume-row">
+                    <div class="resume-date">
+                        2023 – Present
+                    </div>
 
-                    <ul>
-                        <li>Provided childcare for families in the local area.</li>
-                        <li>Helped with daily routines and kept children safe and supervised.</li>
-                        <li>Assisted with light cleaning and keeping household spaces organized.</li>
-                        <li>Communicated with parents about schedules and daily activities.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="resume-row">
-                <div class="date">
-                    2023 – Present
-                </div>
-
-                <div class="details">
-                    <h3>Private Pet Care</h3>
-                    <p><strong>Position:</strong> Pet Sitter / Dog Walker</p>
-
-                    <ul>
-                        <li>Provided pet sitting and dog walking for multiple families.</li>
-                        <li>Helped with feeding, walking, and everyday pet care routines.</li>
-                        <li>Followed owner instructions and made sure pets were cared for responsibly.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <h2>Education</h2>
-
-            <div class="resume-row">
-                <div class="date">
-                    Expected May 2027
+                    <div class="resume-details">
+                        <h3>Private Pet Care</h3>
+                        <p><strong>Pet Sitter / Dog Walker</strong></p>
+                        <ul>
+                            <li>Provided care for pets while their owners were away.</li>
+                            <li>Helped with feeding, walking, and daily pet routines.</li>
+                            <li>Made sure pets were safe and cared for.</li>
+                            <li>Built trust with pet owners through communication and reliability.</li>
+                        </ul>
+                    </div>
                 </div>
 
-                <div class="details">
-                    <h3>Wor-Wic Community College</h3>
-                    <p>A.A. General Studies – Transfer</p>
-                    <p>Currently completing coursework and preparing to transfer to continue my education.</p>
+            </section>
+
+            <section class="resume-section">
+                <h2>Education</h2>
+
+                <div class="resume-row">
+                    <div class="resume-date">
+                        Expected May 2027
+                    </div>
+
+                    <div class="resume-details">
+                        <h3>Wor-Wic Community College</h3>
+                        <p>A.A. General Studies – Transfer</p>
+                        <p>Currently completing college coursework and preparing to transfer.</p>
+                    </div>
                 </div>
-            </div>
 
-            <div class="resume-row">
-                <div class="date">
-                    2025
+                <div class="resume-row">
+                    <div class="resume-date">
+                        2025
+                    </div>
+
+                    <div class="resume-details">
+                        <h3>Stepping Stones Learning Academy</h3>
+                        <p>High School Diploma</p>
+                    </div>
                 </div>
 
-                <div class="details">
-                    <h3>Stepping Stones Learning Academy</h3>
-                    <p>High School Diploma</p>
-                    <p>Graduated early after completing high school requirements.</p>
+            </section>
+
+            <section class="resume-section">
+                <h2>Skills</h2>
+
+                <div class="skills-grid">
+                    <div class="skill">Customer Service</div>
+                    <div class="skill">Communication</div>
+                    <div class="skill">Teamwork</div>
+                    <div class="skill">Multitasking</div>
+                    <div class="skill">Organization</div>
+                    <div class="skill">Time Management</div>
+                    <div class="skill">Problem Solving</div>
+                    <div class="skill">Dependability</div>
                 </div>
-            </div>
 
-        </section>
+            </section>
 
-        <section class="skills">
-            <h2>My Skills</h2>
-
-            <div class="skills-grid">
-                <div class="skill">Communication</div>
-                <div class="skill">Organization</div>
-                <div class="skill">Time Management</div>
-                <div class="skill">Teamwork</div>
-                <div class="skill">Problem Solving</div>
-                <div class="skill">Customer Service</div>
-                <div class="skill">Attention to Detail</div>
-                <div class="skill">Multitasking</div>
-                <div class="skill">Dependability</div>
-            </div>
-        </section>
+        </div>
 
     </main>
 
