@@ -109,68 +109,68 @@
             object-position: center 60%;
         }
 
-        /* Small white botanical details */
+        /* Fine white vine details */
         .vine {
             position: absolute;
-            width: 120px;
-            height: 150px;
-            opacity: 0.65;
+            width: 115px;
+            height: 145px;
+            opacity: 0.75;
             pointer-events: none;
+            z-index: 0;
         }
 
         .vine-top {
             top: 5px;
             right: 8px;
-            transform: rotate(15deg);
         }
 
         .vine-bottom {
             bottom: 5px;
             left: 8px;
-            transform: rotate(195deg);
+            transform: rotate(180deg);
         }
 
         .vine::before {
             content: "";
             position: absolute;
-            width: 2px;
+            width: 1px;
             height: 125px;
-            background-color: rgba(255,255,255,0.85);
+            left: 55px;
+            top: 8px;
+            background: rgba(255,255,255,0.9);
             border-radius: 50%;
-            left: 60px;
-            top: 12px;
-            transform: rotate(35deg);
+            transform: rotate(28deg);
         }
 
         .leaf {
             position: absolute;
-            width: 23px;
-            height: 12px;
-            border: 1.5px solid rgba(255,255,255,0.9);
+            width: 22px;
+            height: 11px;
+            border: 1px solid rgba(255,255,255,0.95);
             border-radius: 100% 0 100% 0;
         }
 
         .leaf-one {
-            top: 30px;
+            top: 20px;
             left: 35px;
             transform: rotate(25deg);
         }
 
         .leaf-two {
-            top: 55px;
-            left: 66px;
+            top: 43px;
+            left: 67px;
             transform: rotate(205deg);
         }
 
         .leaf-three {
-            top: 78px;
-            left: 24px;
+            top: 70px;
+            left: 23px;
             transform: rotate(20deg);
         }
 
         .leaf-four {
-            top: 103px;
-            left: 61px;
+            top: 96px;
+            left: 62px;
             transform: rotate(205deg);
         }
 
@@ -234,12 +234,12 @@
             }
 
             .vine {
-                transform: scale(0.7);
                 opacity: 0.45;
+                transform: scale(0.7);
             }
 
             .vine-bottom {
-                transform: rotate(195deg) scale(0.7);
+                transform: rotate(180deg) scale(0.7);
             }
         }
     </style>
